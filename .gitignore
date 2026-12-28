@@ -1,0 +1,31 @@
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials*
+secrets/
+
+# VM images, local database files and backups
+*.iso
+*.vdi
+*.vmdk
+*.qcow2
+*.vhd
+*.vhdx
+*.db
+*.sqlite
+*.sqlite3
+backups/
+*.dump
+*.bak
+
+# Raw logs and local evidence (publish redacted copies only)
+*.log
+raw-evidence/
+logs/
+.DS_Store
+Thumbs.db
