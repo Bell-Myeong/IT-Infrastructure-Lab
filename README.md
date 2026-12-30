@@ -2,7 +2,7 @@
 
 사기업 전산직 및 IT 인프라 운영 직무를 목표로 소규모 사내 시스템을 개인 실습 환경에 구축하고, 구성·운영·검증·장애 대응 과정을 기록하는 프로젝트입니다.
 
-**현재 진행 상태: 실습 계획 및 기록 양식 작성 완료. 시스템은 아직 구축·검증 전입니다.**
+**현재 진행 상태: Ubuntu WSL2 환경 확인 완료. Linux 기본 운영·서비스 구축은 단계별 진행 예정입니다.**
 
 ## 목표
 
@@ -17,7 +17,7 @@
 
 ```mermaid
 flowchart TD
-    Host["호스트 PC / 관리자"] --> VM["격리된 Ubuntu Server VM"]
+    Host["호스트 PC / 관리자"] --> VM["Ubuntu 24.04 LTS / WSL2"]
     VM --> Web["Nginx 웹 서버"]
     VM --> App["Docker 서비스"]
     App --> DB[("MariaDB")]
@@ -26,13 +26,13 @@ flowchart TD
     DB --> Backup["백업 / 복구 테스트"]
 ```
 
-검증은 개인 PC의 가상화 환경 또는 별도 실습용 VM에서만 수행합니다. 외부 인터넷에 서비스를 공개하지 않고 테스트 계정 및 가상 데이터만 사용합니다.
+검증은 개인 PC의 Ubuntu WSL2 실습 환경에서만 수행합니다. 외부 인터넷에 서비스를 공개하지 않고 테스트 계정 및 가상 데이터만 사용합니다.
 
 ## 실습 로드맵
 
 | 단계 | 주요 실습 | 완료 기준 | 상태 |
 | --- | --- | --- | --- |
-| [01](labs/01-linux-server/README.md) | Linux 서버 준비, 사용자·권한, SSH, 서비스 확인 | 로컬 VM 접속 및 서비스 확인 | 준비 |
+| [01](labs/01-linux-server/README.md) | Linux 서버 준비, 사용자·권한, SSH, 서비스 확인 | Ubuntu WSL2 및 로컬 서비스 확인 | 진행 중 |
 | 02 | IP·서브넷, DNS, 포트 및 네트워크 점검 | 네트워크 상태를 설명하고 접속 실패 원인 확인 | 예정 |
 | 03 | Nginx 웹 서버 및 서비스 로그 | HTTP 응답 및 로그 확인 | 예정 |
 | 04 | Docker Compose 서비스 배포 | 컨테이너 상태·네트워크·재기동 확인 | 예정 |
@@ -48,16 +48,18 @@ flowchart TD
 
 - [실습 기록 양식](templates/lab-record.md)
 - [장애 대응 기록 양식](templates/incident-report.md)
-- [첫 실습: Linux 서버 준비](labs/01-linux-server/README.md)
+- [Linux 서버 실습 가이드](labs/01-linux-server/README.md)
+- [15일 실습 로드맵](ROADMAP.md)
+- [Day 01: WSL2 환경 확인 결과](labs/01-linux-server/day01-wsl2-setup.md)
 
 스크린샷이나 로그를 공개하기 전 계정명, 실제 IP, 비밀번호, 토큰, SSH 개인키 및 개인 정보를 점검하고 필요시 가립니다. 결과 증빙은 재현 가능한 범위 내에서만 공유합니다.
 
-## 개발 및 운영 환경 (예정)
+## 개발 및 운영 환경
 
-| 항목 | 계획 |
+| 항목 | 환경 및 계획 |
 | --- | --- |
-| 서버 OS | Ubuntu Server LTS |
-| 가상화 | 개인 PC에서 사용 가능한 VM 도구 |
+| 서버 OS | Ubuntu 24.04.5 LTS (확인 완료) |
+| 가상화 | Windows WSL2 (확인 완료) |
 | 웹 서비스 | Nginx |
 | 컨테이너 | Docker Compose |
 | 데이터베이스 | MariaDB |
