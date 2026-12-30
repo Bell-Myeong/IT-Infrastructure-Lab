@@ -2,7 +2,7 @@
 
 사기업 전산직 및 IT 인프라 운영 직무를 목표로 소규모 사내 시스템을 개인 실습 환경에 구축하고, 구성·운영·검증·장애 대응 과정을 기록하는 프로젝트입니다.
 
-**현재 진행 상태: Ubuntu WSL2 환경 확인 완료. Linux 기본 운영·서비스 구축은 단계별 진행 예정입니다.**
+**현재 진행 상태: 2/15일 완료. Ubuntu WSL2 환경과 Linux 시스템 자원·사용자·파일 권한을 확인했으며, SSH 및 서비스 실습은 예정입니다.**
 
 ## 목표
 
@@ -51,6 +51,7 @@ flowchart TD
 - [Linux 서버 실습 가이드](labs/01-linux-server/README.md)
 - [15일 실습 로드맵](ROADMAP.md)
 - [Day 01: WSL2 환경 확인 결과](labs/01-linux-server/day01-wsl2-setup.md)
+- [Day 02: Linux 자원 및 파일 권한 관리 결과](labs/01-linux-server/day02-linux-basics.md)
 
 스크린샷이나 로그를 공개하기 전 계정명, 실제 IP, 비밀번호, 토큰, SSH 개인키 및 개인 정보를 점검하고 필요시 가립니다. 결과 증빙은 재현 가능한 범위 내에서만 공유합니다.
 
