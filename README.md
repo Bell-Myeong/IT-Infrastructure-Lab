@@ -2,7 +2,7 @@
 
 사기업 전산직 및 IT 인프라 운영 직무를 목표로 소규모 사내 시스템을 개인 실습 환경에 구축하고, 구성·운영·검증·장애 대응 과정을 기록하는 프로젝트입니다.
 
-**현재 진행 상태: 2/15일 완료. Ubuntu WSL2 환경과 Linux 시스템 자원·사용자·파일 권한을 확인했으며, SSH 및 서비스 실습은 예정입니다.**
+**현재 진행 상태: 3/15일 완료. Ubuntu WSL2 환경, Linux 기본 운영, 로컬 SSH 접속 및 systemd 서비스 관리를 검증했습니다.**
 
 ## 목표
 
@@ -32,7 +32,7 @@ flowchart TD
 
 | 단계 | 주요 실습 | 완료 기준 | 상태 |
 | --- | --- | --- | --- |
-| [01](labs/01-linux-server/README.md) | Linux 서버 준비, 사용자·권한, SSH, 서비스 확인 | Ubuntu WSL2 및 로컬 서비스 확인 | 진행 중 |
+| [01](labs/01-linux-server/README.md) | Linux 서버 준비, 사용자·권한, SSH, 서비스 확인 | Ubuntu WSL2 및 로컬 서비스 확인 | 완료 |
 | 02 | IP·서브넷, DNS, 포트 및 네트워크 점검 | 네트워크 상태를 설명하고 접속 실패 원인 확인 | 예정 |
 | 03 | Nginx 웹 서버 및 서비스 로그 | HTTP 응답 및 로그 확인 | 예정 |
 | 04 | Docker Compose 서비스 배포 | 컨테이너 상태·네트워크·재기동 확인 | 예정 |
@@ -52,6 +52,7 @@ flowchart TD
 - [15일 실습 로드맵](ROADMAP.md)
 - [Day 01: WSL2 환경 확인 결과](labs/01-linux-server/day01-wsl2-setup.md)
 - [Day 02: Linux 자원 및 파일 권한 관리 결과](labs/01-linux-server/day02-linux-basics.md)
+- [Day 03: systemd 및 SSH 서비스 관리 결과](labs/01-linux-server/day03-systemd-ssh.md)
 
 스크린샷이나 로그를 공개하기 전 계정명, 실제 IP, 비밀번호, 토큰, SSH 개인키 및 개인 정보를 점검하고 필요시 가립니다. 결과 증빙은 재현 가능한 범위 내에서만 공유합니다.
 
