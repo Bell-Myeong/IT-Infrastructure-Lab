@@ -2,7 +2,7 @@
 
 사기업 전산직 및 IT 인프라 운영 직무를 목표로 소규모 사내 시스템을 개인 실습 환경에 구축하고, 구성·운영·검증·장애 대응 과정을 기록하는 프로젝트입니다.
 
-**현재 진행 상태: 3/15일 완료. Ubuntu WSL2 환경, Linux 기본 운영, 로컬 SSH 접속 및 systemd 서비스 관리를 검증했습니다.**
+**현재 진행 상태: 4/15일 완료. Linux 기본 운영, 로컬 SSH, 네트워크 점검 및 DNS 장애 범위 분석을 수행했습니다. 일부 도메인의 DNS 실패 원인은 미확정입니다.**
 
 ## 목표
 
@@ -33,7 +33,7 @@ flowchart TD
 | 단계 | 주요 실습 | 완료 기준 | 상태 |
 | --- | --- | --- | --- |
 | [01](labs/01-linux-server/README.md) | Linux 서버 준비, 사용자·권한, SSH, 서비스 확인 | Ubuntu WSL2 및 로컬 서비스 확인 | 완료 |
-| 02 | IP·서브넷, DNS, 포트 및 네트워크 점검 | 네트워크 상태를 설명하고 접속 실패 원인 확인 | 예정 |
+| [02](labs/02-network/day04-network-diagnostics.md) | IP·서브넷, DNS, 포트 및 네트워크 점검 | 네트워크 상태 및 접속 실패 범위 분석 | 완료 (일부 DNS 원인 미확정) |
 | 03 | Nginx 웹 서버 및 서비스 로그 | HTTP 응답 및 로그 확인 | 예정 |
 | 04 | Docker Compose 서비스 배포 | 컨테이너 상태·네트워크·재기동 확인 | 예정 |
 | 05 | MariaDB 데이터 관리, 백업/복구 | 테스트 데이터 복구 검증 | 예정 |
@@ -53,6 +53,7 @@ flowchart TD
 - [Day 01: WSL2 환경 확인 결과](labs/01-linux-server/day01-wsl2-setup.md)
 - [Day 02: Linux 자원 및 파일 권한 관리 결과](labs/01-linux-server/day02-linux-basics.md)
 - [Day 03: systemd 및 SSH 서비스 관리 결과](labs/01-linux-server/day03-systemd-ssh.md)
+- [Day 04: 네트워크 점검 및 DNS 장애 진단](labs/02-network/day04-network-diagnostics.md)
 
 스크린샷이나 로그를 공개하기 전 계정명, 실제 IP, 비밀번호, 토큰, SSH 개인키 및 개인 정보를 점검하고 필요시 가립니다. 결과 증빙은 재현 가능한 범위 내에서만 공유합니다.
 

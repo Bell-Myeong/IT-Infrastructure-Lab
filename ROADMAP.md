@@ -11,7 +11,7 @@
 | 01 | 12/29 (화) | Ubuntu WSL2 설치 및 환경 확인 | [OS·커널·PID 1 확인 기록](labs/01-linux-server/day01-wsl2-setup.md) | 완료 (12/30 실습) |
 | 02 | 12/30 (수) | Linux 사용자·파일·디스크·권한 관리 | [실습 명령 및 실제 결과](labs/01-linux-server/day02-linux-basics.md) | 완료 (12/30 실습) |
 | 03 | 12/31 (목) | systemd 및 SSH 서비스 관리 | [서비스 상태와 로컬 SSH 접속 검증](labs/01-linux-server/day03-systemd-ssh.md) | 완료 (12/31 실습) |
-| 04 | 01/01 (금) | IP·라우팅·DNS·포트 상태 확인 | WSL2 네트워크 구조 및 점검 기록 | 예정 |
+| 04 | 01/01 (금) | IP·라우팅·DNS·포트 상태 확인 | [네트워크 점검 및 DNS 장애 진단](labs/02-network/day04-network-diagnostics.md) | 완료 (01/01 실습, 일부 DNS 원인 미확정) |
 | 05 | 01/04 (월) | Nginx 설치 및 웹 서비스 구성 | 설정 및 로컬 HTTP 응답 증빙 | 예정 |
 | 06 | 01/05 (화) | 웹 서버 로그 및 오류 대응 | 테스트 환경 오류 재현·원인·복구 정리 | 예정 |
 | 07 | 01/06 (수) | Docker 환경 및 컨테이너 관리 | 컨테이너 실행·종료·로그 확인 | 예정 |
